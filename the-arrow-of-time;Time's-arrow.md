@@ -17,7 +17,9 @@
 3, the universe is composed of Space elementary quantum(SEQ),and it is Topologically Invariant 3- dimensional structure(there could be energy state change on SEQ). From the distortion of light around a black hole, it can be seen that distorting the quantum arrangement of the gravitational field also distorts the quantum arrangement of the electromagnetic field. It can be inferred that the quantum of the gravitational field and the quantum of the electromagnetic field should be the same field, different kind quanta are just in different excited states. From this, the hypothesis of the existence of space elementary quantum is derived.
 4, various field quantum and all various micro particle are just different Energy excited states of Space elementary quantum(SEQ),All observable physical quantities or effects can be represented with matrices composed of space elementary quanta on different energy states.
 5, Space elementary quantum(SEQ) has a ground state with ground energy( such as ground state spin form or vibration form) this can be one possible explanation on the phenomenon of parity non conservation.
+
 **The course of defining time:**
+
 A, I assume that the universe is composed of Space elementary quantum(SEQ). various field quantum and all various micro particle are just different Energy excited states of Space elementary quantum(SEQ) or can be represented with matrices composed of space elementary quanta on different energy states.
 
 Space elementary quantum(SEQ) is the Electromagnetic wave conducting medium. The matters with masses and their movements are the wave on the Electromagnetic wave conducting medium as well, and in this assumption framework, Nothing can really go through the space, light speed is the maximum conducting speed in the space,so it doesn’t exist speed stacking over the speed of light. Everything is just some energy state of Space elementary quantum(SEQ).
